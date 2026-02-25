@@ -1,0 +1,23 @@
+{
+  "agents": [
+    {
+      "agent_id": "699eb485beec997879afca35",
+      "name": "Task Assistant Agent",
+      "node_id": "task_assistant_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "knowledge_base": false,
+        "memory": true
+      },
+      "response_schema_path": "response_schemas/task_assistant_agent.json"
+    }
+  ],
+  "workflow_path": "workflow.json",
+  "created_at": "2026-02-25"
+}

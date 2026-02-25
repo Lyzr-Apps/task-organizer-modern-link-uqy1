@@ -1,0 +1,47 @@
+{
+  "agent_name": "Task Assistant Agent",
+  "agent_id": "699eb485beec997879afca35",
+  "description": "Analyzes the user's to-do list to provide intelligent prioritization suggestions, daily focus recommendations, dependency insights, and natural-language task management (e.g., bulk rescheduling, overdue summaries, category-based breakdowns). Has memory enabled for conversational context.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "recommendations": [
+      {
+        "task_name": "string",
+        "reason": "string",
+        "priority": "string",
+        "suggested_action": "string"
+      }
+    ],
+    "overdue_tasks": [
+      {
+        "task_name": "string",
+        "days_overdue": "string",
+        "suggested_new_date": "string"
+      }
+    ],
+    "message": "string"
+  },
+  "example_response": {
+    "summary": "A brief summary of the assistant's analysis or recommendation",
+    "recommendations": [
+      {
+        "task_name": "Name of the task being recommended",
+        "reason": "Why this task is recommended",
+        "priority": "Priority level: Urgent, High, Medium, or Low",
+        "suggested_action": "What the user should do with this task"
+      }
+    ],
+    "overdue_tasks": [
+      {
+        "task_name": "Name of the overdue task",
+        "days_overdue": "How many days the task is overdue",
+        "suggested_new_date": "Suggested new date for rescheduling"
+      }
+    ],
+    "message": "Conversational message to the user with detailed advice and encouragement"
+  },
+  "schema_file": "response_schemas/task_assistant_agent.json"
+}
